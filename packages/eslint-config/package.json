@@ -14,12 +14,12 @@
   "dependencies": {
     "@eslint/js": "catalog:",
     "@vitest/eslint-plugin": "1.6.28",
-    "eslint-config-prettier": "10.1.8",
+    "eslint-config-prettier": "10.1.9",
     "eslint-plugin-react-hooks": "7.1.1",
-    "eslint-plugin-testing-library": "7.16.2",
+    "eslint-plugin-testing-library": "7.16.3",
     "eslint-plugin-turbo": "2.11.13",
-    "globals": "17.14.0",
-    "typescript-eslint": "8.73.0"
+    "globals": "17.15.0",
+    "typescript-eslint": "8.74.0"
   },
   "devDependencies": {
     "eslint": "catalog:",
