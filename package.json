@@ -21,9 +21,9 @@
     "test:scaffold": "node scripts/test-scaffold.mts"
   },
   "devDependencies": {
-    "@changesets/cli": "3.0.3",
-    "@lhci/cli": "0.16.1",
-    "prettier": "3.10.1",
+    "@changesets/cli": "3.1.0",
+    "@lhci/cli": "0.17.0",
+    "prettier": "3.10.2",
     "turbo": "2.11.13",
     "typescript": "catalog:"
   },
