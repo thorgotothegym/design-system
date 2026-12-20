@@ -34,7 +34,7 @@
     "@aleixvidal/typescript-config": "workspace:*",
     "@types/node": "catalog:",
     "eslint": "catalog:",
-    "style-dictionary": "5.8.0",
+    "style-dictionary": "5.8.1",
     "tsup": "catalog:",
     "typescript": "catalog:",
     "vitest": "catalog:"
